@@ -1,0 +1,44 @@
+{
+  "sprites": [
+    {
+      "fileName": "rocket.png",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "fileName": "rocket_0.png",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 512
+    },
+    {
+      "fileName": "rocket_1.png",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 1024
+    },
+    {
+      "fileName": "rocket_2.png",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 1536
+    },
+    {
+      "fileName": "rocket_stop.png",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 2048
+    }
+  ],
+  "packMode": "vertical",
+  "padding": 0,
+  "backgroundColor": "rgba(0, 0, 0, 0)",
+  "spriteSheetWidth": 512,
+  "spriteSheetHeight": 2560
+}
